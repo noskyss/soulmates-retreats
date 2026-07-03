@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontakt — Soulmates Retreats</title>
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="bar">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.png" alt="Soulmates Retreats">
+      <span class="brand-name">Soulmates Retreats</span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu">☰</button>
+    <nav class="main">
+      <a href="index.html">Domů</a>
+      <a href="retreaty.html">Retreaty</a>
+      <a href="o-nas.html">O nás</a>
+      <a href="kontakt.html" class="active">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<section class="kicker-page">
+  <div class="wrap">
+    <p class="eyebrow">Kontakt</p>
+    <h1 style="font-size:clamp(2.2rem,4vw,3.2rem); color:var(--wine-deep);">Ozvi se nám</h1>
+    <p class="lede">Máš dotaz k retreatu, nebo chceš vědět o novém termínu jako první? Napiš.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two-col">
+    <div>
+      <!-- Formspree: nahraď "tvuj-form-id" ID formuláře z formspree.io -->
+      <form action="https://formspree.io/f/tvuj-form-id" method="POST">
+        <div class="form-grid" style="grid-template-columns:1fr;">
+          <div class="field">
+            <label for="jmeno">Jméno</label>
+            <input type="text" id="jmeno" name="jmeno" required placeholder="Tvoje jméno" style="border:1px solid rgba(100,21,57,.3); background:transparent; color:var(--ink);">
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required placeholder="tvuj@email.cz" style="border:1px solid rgba(100,21,57,.3); background:transparent; color:var(--ink);">
+          </div>
+          <div class="field">
+            <label for="zprava">Zpráva</label>
+            <textarea id="zprava" name="zprava" required placeholder="Napiš nám..." style="border:1px solid rgba(100,21,57,.3); background:transparent; color:var(--ink);"></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn" style="margin-top:12px;">Odeslat zprávu</button>
+      </form>
+    </div>
+    <div>
+      <ul class="info-list">
+        <li><span class="k">E-mail</span><span><a href="mailto:ahoj@soulmatesretreats.cz">ahoj@soulmatesretreats.cz</a></span></li>
+        <li><span class="k">Instagram</span><span><a href="https://instagram.com" target="_blank" rel="noopener">@soulmatesretreats</a></span></li>
+        <li><span class="k">Sídlo</span><span>Praha, Česká republika</span></li>
+      </ul>
+      <p style="margin-top:24px; color:#544a5c;">Odpovídáme obvykle do 48 hodin. Pro rezervaci konkrétního retreatu použij přímo formulář na stránce daného retreatu — dostaneš tak rovnou i informace k platbě.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <img src="assets/img/logo.png" alt="Soulmates Retreats" style="height:56px; margin-bottom:16px;">
+      <p style="font-size:.88rem; color:#a89bb5; max-width:32ch;">Retreaty, které tě obejmou a nepustí.</p>
+    </div>
+    <div>
+      <h4>Navigace</h4>
+      <a href="index.html">Domů</a>
+      <a href="retreaty.html">Retreaty</a>
+      <a href="o-nas.html">O nás</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+    <div>
+      <h4>Sandra &amp; Roxana</h4>
+      <a href="mailto:ahoj@soulmatesretreats.cz">ahoj@soulmatesretreats.cz</a>
+      <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+  <div class="foot-bottom">© 2026 Soulmates Retreats. Všechna práva vyhrazena.</div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
